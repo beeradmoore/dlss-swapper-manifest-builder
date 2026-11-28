@@ -44,4 +44,7 @@ internal class Manifest
 
     [JsonPropertyName("known_dlls")]
     public KnownDLLs KnownDLLs { get; set; } = new KnownDLLs();
+
+    [JsonPropertyName("signature")]
+    public ManifestSignature? Signature { get; set; } = null;
 }

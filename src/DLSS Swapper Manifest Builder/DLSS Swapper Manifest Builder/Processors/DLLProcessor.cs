@@ -185,6 +185,8 @@ public abstract class DLLProcessor
                             dllRecord.AdditionalLabel = CustomAdditionalLabels[dllRecord.MD5Hash];
                         }
 
+                        //dllRecord.Signature = Signer.CreateManifestSignature(dllExtractFilename);
+
                         if (dllRecords.ContainsKey(dllRecord.MD5Hash) == false)
                         {
                             ValidateAndProcessDLLRecord(dllRecord);
@@ -233,6 +235,8 @@ public abstract class DLLProcessor
                         {
                             dllRecord.AdditionalLabel = CustomAdditionalLabels[dllRecord.MD5Hash];
                         }
+
+                        //dllRecord.Signature = Signer.CreateManifestSignature(dllExtractFilename);
 
                         if (dllRecords.ContainsKey(dllRecord.MD5Hash) == false)
                         {
@@ -378,6 +382,7 @@ public abstract class DLLProcessor
                     var loadedRecord = DLLRecord.FromFile(dllExtractFilename, ExpectedDLLName);
                     dllRecord.InternalName = loadedRecord.InternalName ?? string.Empty;
                     dllRecord.InternalNameExtra = loadedRecord.InternalNameExtra ?? string.Empty;
+                    //dllRecord.Signature = Signer.CreateManifestSignature(dllExtractFilename);
                 }
                 // TODO: Extract data out of the zip
 
@@ -452,4 +457,46 @@ public abstract class DLLProcessor
             File.Copy(oldZipFilename, zipOutputFile);
         }
     }
+
+    /*
+    public async Task SignMissingRecords(IReadOnlyList<DLLRecord> dllRecords)
+    {
+        foreach (var dllRecord in dllRecords)
+        {
+            if (dllRecord.Signature is null)
+            {
+                var fileName = Path.GetFileName(dllRecord.DownloadUrl);
+                var expectedZipPath = Path.Combine(BaseInputPath, fileName);
+
+                // It isn't for the zip, but for the file inside the zip.
+                Log.Information($"Getting signature for {fileName}");
+
+                if (File.Exists(expectedZipPath) == false)
+                {
+                    throw new Exception($"Zip path needs to exist to sign missing records. ({expectedZipPath})");
+                }
+
+                using (var fileStream = File.OpenRead(expectedZipPath))
+                {
+                    using (var archive = new ZipArchive(fileStream, ZipArchiveMode.Read, true))
+                    {
+                        var entries = archive.Entries.ToList();
+                        if (entries.Count != 1)
+                        {
+                            Debugger.Break();
+                            continue;
+                        }
+
+                        var dllEntry = entries[0];
+
+                        using (var dllStream = await dllEntry.OpenAsync())
+                        {
+                            dllRecord.Signature = Signer.CreateManifestSignature(dllStream);
+                        }
+                    }
+                }
+            }
+        }
+    }
+    */
 }
