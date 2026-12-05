@@ -187,6 +187,8 @@ using (var stream = File.OpenRead(knownDLLSourcesMissingPath))
 // Sign the manifest.
 using (var memoryStream = new MemoryStream())
 {
+	var manifestSigner = new ManifestSigner();
+
     // Clear current signatre and set signing date
     manifest.ManifestSignature = string.Empty;
     manifest.ManifestSignatureDate = DateTime.UtcNow;
@@ -196,12 +198,21 @@ using (var memoryStream = new MemoryStream())
 
 	// Generate signature
 	memoryStream.Position = 0;
-	manifest.ManifestSignature = Signer.GetSignature(memoryStream);
+	var privatePem = Path.Combine("..", "..", "..", "..", "manifest_private.pem");
+	manifest.ManifestSignature = manifestSigner.GetSignature(memoryStream, privatePem);
 
     // Create the json again, this time with the signature
     memoryStream.Position = 0;
     memoryStream.SetLength(0);
     JsonSerializer.Serialize(memoryStream, manifest, new JsonSerializerOptions() { WriteIndented = true });
+
+    var valid = await manifestSigner.ValidateManifestSignatureAsync(memoryStream);
+	if (valid == false)
+    {
+		Log.Error("Could not verify signed manifest.");
+        Debugger.Break();
+        return 0;
+    }
 
     // Write the json out
     using (var fileStream = File.Create(DLLProcessor.OutputManifestPath))
