@@ -68,10 +68,6 @@ public class DLLRecord : IComparable<DLLRecord>
     [JsonPropertyName("dll_source")]
     public string DllSource { get; set; } = string.Empty;
 
-    // This has nothing to do with IsSignatureValid. 
-    //[JsonPropertyName("signature")]
-    //public ManifestSignature? Signature { get; set; }
-
     [JsonIgnore]
     public GameAssetType AssetType { get; set; } = GameAssetType.Unknown;
 
@@ -312,13 +308,4 @@ public class DLLRecord : IComparable<DLLRecord>
 			_ => string.Empty,
         };
     }
-}
-
-public class ManifestSignature
-{
-    [JsonPropertyName("signature")]
-    public string Signature { get; set; } = string.Empty;
-
-    [JsonPropertyName("signed_date")]
-    public DateTime SignedDate { get; set; } = DateTime.MinValue;
 }

@@ -184,38 +184,29 @@ using (var stream = File.OpenRead(knownDLLSourcesMissingPath))
 	}
 }
 
-/*
-await dlssProcessor.SignMissingRecords(manifest.DLSS);
-await dlssgProcessor.SignMissingRecords(manifest.DLSS_G);
-await dlssdProcessor.SignMissingRecords(manifest.DLSS_D);
-await fsr31dx12Processor.SignMissingRecords(manifest.FSR_31_DX12);
-await fsr31vkProcessor.SignMissingRecords(manifest.FSR_31_VK);
-await xessProcessor.SignMissingRecords(manifest.XeSS);
-await xellProcessor.SignMissingRecords(manifest.XeLL);
-await xessfgProcessor.SignMissingRecords(manifest.XeSS_FG);
-await xessDX11Processor.SignMissingRecords(manifest.XeSS_DX11);
-*/
-
 // Sign the manifest.
-manifest.Signature = null;
+manifest.ManifestSignature = string.Empty;
 using (var memoryStream = new MemoryStream())
 {
-	// Create json with null signature first
+	// Set date that we are signing this
+    manifest.ManifestSignatureDate = DateTime.UtcNow;
+
+    // Create json with empty signature first
     JsonSerializer.Serialize(memoryStream, manifest, new JsonSerializerOptions() { WriteIndented = true });
 
 	// Generate signature
 	memoryStream.Position = 0;
-	manifest.Signature = Signer.CreateManifestSignature(memoryStream);
+	manifest.ManifestSignature = Signer.GetSignature(memoryStream);
 
-	// Clear the stream.
-	memoryStream.Position = 0;
+    // Clear the stream
+    memoryStream.Position = 0;
 	memoryStream.SetLength(0);
 
-	// Create the json again, this time with the signature.
+	// Create the json again, this time with the signature
     JsonSerializer.Serialize(memoryStream, manifest, new JsonSerializerOptions() { WriteIndented = true });
 
-	// Write the json out.
-	using (var fileStream = File.Create(DLLProcessor.OutputManifestPath))
+    // Write the json out
+    using (var fileStream = File.Create(DLLProcessor.OutputManifestPath))
 	{
 		memoryStream.Position = 0;
         await memoryStream.CopyToAsync(fileStream);
