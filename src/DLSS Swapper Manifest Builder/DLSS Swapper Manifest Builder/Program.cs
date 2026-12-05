@@ -233,6 +233,15 @@ if (File.Exists(dlssSwapperRepoManifestPath))
 	File.Copy(DLLProcessor.OutputManifestPath, dlssSwapperRepoManifestPath, true);
 }
 
+// COpy to DLSS Swapper static_assets file
+var dlssSwapperStaticManifestPath = Path.Combine("..", "..", "..", "..", "..", "..", "..", "dlss-swapper", "src", "Assets", "static_manifest.json");
+if (File.Exists(dlssSwapperStaticManifestPath))
+{
+    File.Copy(DLLProcessor.OutputManifestPath, dlssSwapperStaticManifestPath, true);
+}
+
+
+
 // Cleanup.
 
 if (Directory.Exists(DLLProcessor.TempFilesPath))
