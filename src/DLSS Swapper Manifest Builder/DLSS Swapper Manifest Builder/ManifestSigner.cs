@@ -17,12 +17,12 @@ internal class ManifestSigner
             throw new Exception($"Could not find private key {privatePem}");
         }
 
-        using (var ecdsa = ECDsa.Create())
+        using (var ecdsa = ECDsa.Create(ECCurve.NamedCurves.nistP384))
         {
             var pemData = File.ReadAllText(privatePem);
             ecdsa.ImportFromPem(pemData);
 
-            var signature = ecdsa.SignData(stream, HashAlgorithmName.SHA256);
+            var signature = ecdsa.SignData(stream, HashAlgorithmName.SHA384);
 
             return Convert.ToBase64String(signature);
         }
@@ -82,11 +82,11 @@ internal class ManifestSigner
                     memoryStream.Position = 0;
 
                     // Verify the signature
-                    using (var ecdsa = ECDsa.Create())
+                    using (var ecdsa = ECDsa.Create(ECCurve.NamedCurves.nistP384))
                     {
                         ecdsa.ImportFromPem(publicKey);
                         var signature = Convert.FromBase64String(manifestSignature);
-                        var verify = ecdsa.VerifyData(memoryStream, signature, HashAlgorithmName.SHA256);
+                        var verify = ecdsa.VerifyData(memoryStream, signature, HashAlgorithmName.SHA384);
                         return verify;
                     }
                 }
