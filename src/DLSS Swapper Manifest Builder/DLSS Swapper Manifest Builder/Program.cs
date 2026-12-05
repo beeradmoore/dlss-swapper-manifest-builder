@@ -184,9 +184,43 @@ using (var stream = File.OpenRead(knownDLLSourcesMissingPath))
 	}
 }
 
-var manifestJson = JsonSerializer.Serialize(manifest, new JsonSerializerOptions() { WriteIndented = true });
+// Sign the manifest.
+using (var memoryStream = new MemoryStream())
+{
+	var manifestSigner = new ManifestSigner();
 
-File.WriteAllText(DLLProcessor.OutputManifestPath, manifestJson);
+    // Clear current signatre and set signing date
+    manifest.ManifestSignature = string.Empty;
+    manifest.ManifestSignatureDate = DateTime.UtcNow;
+
+    // Create json with empty signature first
+    JsonSerializer.Serialize(memoryStream, manifest, new JsonSerializerOptions() { WriteIndented = true });
+
+	// Generate signature
+	memoryStream.Position = 0;
+	var privatePem = Path.Combine("..", "..", "..", "..", "manifest_private.pem");
+	manifest.ManifestSignature = manifestSigner.GetSignature(memoryStream, privatePem);
+
+    // Create the json again, this time with the signature
+    memoryStream.Position = 0;
+    memoryStream.SetLength(0);
+    JsonSerializer.Serialize(memoryStream, manifest, new JsonSerializerOptions() { WriteIndented = true });
+
+    var valid = await manifestSigner.ValidateManifestSignatureAsync(memoryStream);
+	if (valid == false)
+    {
+		Log.Error("Could not verify signed manifest.");
+        Debugger.Break();
+        return 0;
+    }
+
+    // Write the json out
+    using (var fileStream = File.Create(DLLProcessor.OutputManifestPath))
+	{
+		memoryStream.Position = 0;
+        await memoryStream.CopyToAsync(fileStream);
+	}
+}
 
 // Copy to root of the repo
 var repoRootManifestPath = Path.Combine("..", "..", "..", "..", "..", "..", "manifest.json");
@@ -198,6 +232,15 @@ if (File.Exists(dlssSwapperRepoManifestPath))
 {
 	File.Copy(DLLProcessor.OutputManifestPath, dlssSwapperRepoManifestPath, true);
 }
+
+// COpy to DLSS Swapper static_assets file
+var dlssSwapperStaticManifestPath = Path.Combine("..", "..", "..", "..", "..", "..", "..", "dlss-swapper", "src", "Assets", "static_manifest.json");
+if (File.Exists(dlssSwapperStaticManifestPath))
+{
+    File.Copy(DLLProcessor.OutputManifestPath, dlssSwapperStaticManifestPath, true);
+}
+
+
 
 // Cleanup.
 
