@@ -185,10 +185,10 @@ using (var stream = File.OpenRead(knownDLLSourcesMissingPath))
 }
 
 // Sign the manifest.
-manifest.ManifestSignature = string.Empty;
 using (var memoryStream = new MemoryStream())
 {
-	// Set date that we are signing this
+    // Clear current signatre and set signing date
+    manifest.ManifestSignature = string.Empty;
     manifest.ManifestSignatureDate = DateTime.UtcNow;
 
     // Create json with empty signature first
@@ -198,11 +198,9 @@ using (var memoryStream = new MemoryStream())
 	memoryStream.Position = 0;
 	manifest.ManifestSignature = Signer.GetSignature(memoryStream);
 
-    // Clear the stream
+    // Create the json again, this time with the signature
     memoryStream.Position = 0;
-	memoryStream.SetLength(0);
-
-	// Create the json again, this time with the signature
+    memoryStream.SetLength(0);
     JsonSerializer.Serialize(memoryStream, manifest, new JsonSerializerOptions() { WriteIndented = true });
 
     // Write the json out
