@@ -69,6 +69,9 @@ if (File.Exists(handledIssuesFile))
 // Some issues are triggered as handled manually so they will be skipped lower.
 var manuallyHandledIssues = new int[]
 {
+    5182, 5145, 5144, 5143, 5122, 5095, 5074, 5033, 5032, 5021,
+    5004, 4991, 4974, 4915, 4907, 4896, 4892, 4889, 
+
     4839, 4834, 4812, 4760, 4718, 4710, 
 
 
@@ -572,6 +575,28 @@ try
                 GameAssetType.XeLL => manifest.XeLL,
                 GameAssetType.DirectStorage => manifest.DirectStorage,
                 GameAssetType.DirectStorageCore => manifest.DirectStorageCore,
+
+                /*
+                GameAssetType.FidelityFX_SDK2_FrameGeneration_DX12 => manifest.,
+                GameAssetType.FidelityFX_SDK2_Loader_DX12 => manifest.,
+                GameAssetType.FidelityFX_SDK2_RadianceCache_DX12 => manifest.,
+                GameAssetType.FidelityFX_SDK2_Upscaler_DX12 => manifest.,
+                GameAssetType.Streamline_Reflex => manifest.,
+                GameAssetType.Streamline_PCL => manifest.,
+                GameAssetType.Streamline_NvPerf => manifest.,
+                GameAssetType.Streamline_NIS => manifest.,
+                GameAssetType.Streamline_Interposer => manifest.,
+                GameAssetType.Streamline_DLSS_G => manifest.,
+                GameAssetType.Streamline_DLSS_D => manifest.,
+                GameAssetType.Streamline_DLSS => manifest.,
+                GameAssetType.Streamline_DirectSR => manifest.,
+                GameAssetType.Streamline_DeepDVC => manifest.,
+                GameAssetType.Streamline_Common => manifest.,
+                GameAssetType.DeepDVC => manifest.,
+                GameAssetType.NvLowLatencyVK => manifest.,
+                GameAssetType.DLSS_NR => manifest.,
+                */
+
                 _ => null
             };
 

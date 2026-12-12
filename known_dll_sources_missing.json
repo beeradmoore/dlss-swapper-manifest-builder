@@ -13,12 +13,97 @@
     {
       "dll_type": "DLSS",
       "version": "310.9.16.0",
-      "hash": "C77DDAE731F54720DDEEEE06AC356C5A",
+      "hash": "DC1A83569DCBE51823C1B108A9EDE468",
+      "sources": {
+        "EpicGamesStore": [
+          "\u970D\u683C\u6C83\u8328\u4E4B\u9057",
+          "Hogwarts Legacy",
+          "Metro Last Light Redux",
+          "\u0425\u043E\u0433\u0432\u0430\u0440\u0442\u0441. \u041D\u0430\u0441\u043B\u0435\u0434\u0438\u0435"
+        ],
+        "XboxApp": [
+          "Aniimo Legend",
+          "Microsoft Flight Simulator 2024"
+        ],
+        "ManuallyAdded": [
+          "juegos",
+          "HogwartsLegacy",
+          "GoW.Ragnarok.Digital.Deluxe",
+          "Stranger.of.Paradise.Final.Fantasy.Origin.v1.30.Incl.ALL.DLC",
+          "The Legend of Zelda Ocarina of Time",
+          "\u71D5\u4E91\u5341\u516D\u58F0 Where Winds Meet"
+        ],
+        "Steam": [
+          "Hogwarts Legacy",
+          "War Thunder",
+          "The Witcher 3: Wild Hunt \u2014 Remastered",
+          "World of Warships",
+          "Tanki Online",
+          "Turbo Golf Racing",
+          "CPM 2",
+          "World of Warplanes",
+          "World of Tanks Blitz",
+          "World of Tanks",
+          "Quarantine Zone: The Last Check",
+          "Metro 2033 Redux",
+          "No Man\u0027s Sky",
+          "Assetto Corsa Rally",
+          "Cities: Skylines II",
+          "Metro: Last Light Redux",
+          "Bodycam",
+          "Where Winds Meet",
+          "Atlas Fallen",
+          "Euro Truck Simulator 2",
+          "American Truck Simulator",
+          "Active Matter",
+          "3DMark",
+          "Bully: Scholarship Edition",
+          "Grand Theft Auto V Legacy",
+          "Elite Dangerous",
+          "Subliminal",
+          "Saint Seiya: Soldiers\u0027 Soul",
+          "FIFA 22",
+          "Grand Theft Auto V Enhanced",
+          "Divinity: Original Sin Enhanced Edition",
+          "Ready or Not",
+          "Tainted Grail: The Fall of Avalon",
+          "Palworld",
+          "Grand Theft Auto III - The Definitive Edition",
+          "Grand Theft Auto: Vice City - The Definitive Edition",
+          "Cyberpunk 2077",
+          "FATE: Reawakened",
+          "Clair Obscur: Expedition 33",
+          "Assassin\u0027s Creed Shadows",
+          "Crimson Desert Enhanced",
+          "CONTROL Resonant"
+        ],
+        "GOG": [
+          "The Elder Scrolls V: Skyrim Special Edition"
+        ],
+        "EAApp": [
+          "F1\u00AE 22"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS",
+      "version": "310.9.16.0",
+      "hash": "D5D51DA7314310A4F92DA94060E018B1",
       "sources": {
         "Steam": [
-          "Dragon\u0027s Dogma 2",
-          "The Witcher 3: Wild Hunt \u2014 Remastered",
-          "ELDEN RING"
+          "War Thunder"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS",
+      "version": "310.9.1.0",
+      "hash": "162AD92352B178675BC099448F9134BE",
+      "sources": {
+        "Steam": [
+          "Half-Life 2 RTX",
+          "BeamNG.drive",
+          "Portal with RTX"
         ]
       }
     },
@@ -31,6 +116,12 @@
           "CONTROL Resonant"
         ],
         "ManuallyAdded": [
+          "CONTROL Resonant"
+        ],
+        "EpicGamesStore": [
+          "CONTROL Resonant"
+        ],
+        "XboxApp": [
           "CONTROL Resonant"
         ]
       }
@@ -256,7 +347,35 @@
           "appid_393380",
           "Granblue Fantasy: Relink",
           "\u65E0\u51E1\u4ED9\u57DF Demo",
-          "\u002783"
+          "\u002783",
+          "Tropical Lust",
+          "Exo Rally Championship",
+          "Teddy\u0027s Haven",
+          "Forest Doesn\u2019t Care",
+          "ALIGNMENT Demo",
+          "FEAR OF FAITH",
+          "DIG Raiders: Anomaly Extraction",
+          "GOALS",
+          "ArcheAge Chronicles",
+          "EVERSPACE\u2122 2 - Demo",
+          "Ranger\u2019s Path: National Park Simulator",
+          "FragPunk",
+          "Phantom Line: Prologue",
+          "VR HOT",
+          "Trials Survivors",
+          "The Talos Principle 2",
+          "God Save Birmingham Playtest",
+          "GRAVHOUNDS",
+          "Sirens Demo",
+          "Ascent: Rivals Playtest",
+          "DinoBones: Tidy Up the Museum",
+          "Wyldheart Demo",
+          "Vaultbreakers Playtest",
+          "Mandate Order",
+          "\u5B97\u95E8\u8D77\u6E90",
+          "RuneScape: Dragonwilds Early Adopter Soundtrack",
+          "NO BACKUP",
+          "Deadzone Rogue 2 Demo"
         ],
         "ManuallyAdded": [
           "Gothic 1 Remake",
@@ -270,7 +389,13 @@
           "Rehaunted",
           "Trails in the Sky 1st Chapter",
           "Trails in the Sky 2nd Chapter",
-          "GMZZLauncher"
+          "GMZZLauncher",
+          "STAR WARS - Galactic Racer",
+          "SteamLibrary",
+          "Silver Palace",
+          "DNA Game",
+          "Assetto.Corsa.Rally",
+          "Bodycam"
         ],
         "GOG": [
           "Gothic 1 Remake"
@@ -282,10 +407,23 @@
           "THE FINALS",
           "Beast of Reincarnation",
           "RuneScape: Dragonwilds",
-          "Mistfall Hunter"
+          "Mistfall Hunter",
+          "Train Sim World\u00AE 7",
+          "GRAVHOUNDS"
         ],
         "EpicGamesStore": [
-          "No More Room in Hell 2"
+          "No More Room in Hell 2",
+          "Marvel Rivals"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS",
+      "version": "310.6.0.0",
+      "hash": "CA79C2DA2C701361CAB9C2376ABE4869",
+      "sources": {
+        "Steam": [
+          "EMPULSE"
         ]
       }
     },
@@ -441,7 +579,13 @@
           "\u7EDD\u533A\u96F6",
           "Anno 117",
           "Resonance - A Plague Tale Legacy",
-          "007.First.Light-InsaneRamZes"
+          "007.First.Light-InsaneRamZes",
+          "Where Winds Meet",
+          "MSFS 2024",
+          "DS2",
+          "MSFS2024",
+          "Yimo",
+          "\u71D5\u4E91"
         ],
         "UbisoftConnect": [
           "Assassin\u0027s Creed Shadows",
@@ -454,7 +598,8 @@
         ],
         "EAApp": [
           "Battlefield\u2122 6",
-          "skate."
+          "skate.",
+          "\u300A\u6218\u5730\u98CE\u4E91\u2122 6\u300B"
         ],
         "EpicGamesStore": [
           "Where Winds Meet"
@@ -474,10 +619,14 @@
           "Subnautica 2",
           "Quarantine Zombies - Prologue",
           "VEIN",
-          "Far Far West"
+          "Far Far West",
+          "Phantom Line: Prologue",
+          "Ascent: Rivals Playtest"
         ],
         "ManuallyAdded": [
-          "Gothic 1 Remake"
+          "Gothic 1 Remake",
+          "SteamLibrary",
+          "Games"
         ],
         "GOG": [
           "Gothic 1 Remake"
@@ -510,11 +659,16 @@
           "Onimusha: Way of the Sword",
           "Onimusha: Way of the Sword DEMO",
           "John Carpenter\u0027s Toxic Commando",
-          "RoadCraft - Public Test Server"
+          "RoadCraft - Public Test Server",
+          "Attack on Titan 3 / A.O.T. 3 DEMO",
+          "Total War: SHOGUN 2 - Complete Edition",
+          "DEAD OR ALIVE 6 Last Round",
+          "Arknights: Endfield"
         ],
         "XboxApp": [
           "No Man\u0027s Sky",
-          "Crimson Desert"
+          "Crimson Desert",
+          "Onimusha: Way of the Sword"
         ],
         "BattleNet": [
           "Diablo IV"
@@ -542,7 +696,10 @@
           "Arknights: Endfield",
           "Onimusha Way of the Sword",
           "Anno 117",
-          "Hypergryph Launcher"
+          "Hypergryph Launcher",
+          "Arknights Endfield bilibili",
+          "games",
+          "gamer"
         ],
         "EAApp": [
           "Battlefield\u2122 6",
@@ -565,7 +722,8 @@
           "Dragonkin: The Banished",
           "DrainSim Demo",
           "DrainSim",
-          "Couch Planes Playtest"
+          "Couch Planes Playtest",
+          "Aphelion"
         ],
         "XboxApp": [
           "Aphelion"
@@ -578,7 +736,8 @@
       "hash": "9C9FA14E7580B4579D51D44CF54C3962",
       "sources": {
         "ManuallyAdded": [
-          "Wuthering Waves"
+          "Wuthering Waves",
+          "NFSU_RTX_v0.5-fullgame"
         ],
         "Steam": [
           "Metro Exodus Enhanced Edition",
@@ -587,6 +746,16 @@
         ],
         "XboxApp": [
           "Forza Motorsport"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS",
+      "version": "310.3.0.0",
+      "hash": "4952B55FE59A0CCC3B0AD6C16D2A2420",
+      "sources": {
+        "Steam": [
+          "Cronos: The New Dawn"
         ]
       }
     },
@@ -649,7 +818,11 @@
           "KEEP GAMBLING",
           "Boba Cafe Simulator",
           "The Callisto Protocol",
-          "Backrooms Lost Runners Demo"
+          "Backrooms Lost Runners Demo",
+          "High On Life 2",
+          "Backrooms Lost Runners",
+          "Aphelion",
+          "The Night Shift"
         ],
         "ManuallyAdded": [
           "Cronos The New Dawn",
@@ -670,7 +843,9 @@
           "Quarantine Zone - The Last Check",
           "High On Life 2",
           "Tormented Souls 2",
-          "Deadzone Rogue"
+          "Deadzone Rogue",
+          "Petit Planet Game",
+          "SteamLibrary"
         ],
         "EpicGamesStore": [
           "RENNSPORT",
@@ -689,7 +864,8 @@
         ],
         "GOG": [
           "JDM: Japanese Drift Master",
-          "SpongeBob Squarepants: Titans of the Tide"
+          "SpongeBob Squarepants: Titans of the Tide",
+          "Cronos: The New Dawn"
         ]
       }
     },
@@ -883,7 +1059,13 @@
           "M.I.N.S.K. Playtest",
           "Tyr Playtest",
           "ACE COMBAT 8: WINGS OF THEVE",
-          "City Car Driving 2.0"
+          "City Car Driving 2.0",
+          "Tyr",
+          "Borderlands 4",
+          "Stupid Never Dies",
+          "Rideshare \\",
+          "Stupid Never Dies: First Bite Demo",
+          "Recharge"
         ],
         "XboxApp": [
           "DOOM: The Dark Ages",
@@ -913,7 +1095,8 @@
           "Fortnite",
           "Halo: Campaign Evolved",
           "Call of Duty\u00AE Black Ops 6",
-          "Dune: Awakening"
+          "Dune: Awakening",
+          "The Blood of Dawnwalker"
         ],
         "ManuallyAdded": [
           "MindsEye",
@@ -1023,7 +1206,12 @@
           "Engine",
           "Deborah\u0027s Room",
           "The.Blood.of.Dawnwalker.v1.0.5",
-          "Halo- Campaign Evolved"
+          "Halo- Campaign Evolved",
+          "Mafia - The Old Country",
+          "ACE COMBAT 8 - WINGS OF THEVE",
+          "gamer",
+          "Fortnite",
+          "InfinityNikkiGlobal Launcher"
         ],
         "BattleNet": [
           "Diablo IV",
@@ -1155,7 +1343,8 @@
           "Games"
         ],
         "EAApp": [
-          "\u6781\u901F\u6ED1\u677F"
+          "\u6781\u901F\u6ED1\u677F",
+          "skate."
         ]
       }
     },
@@ -1167,7 +1356,8 @@
         "Steam": [
           "Cosmic Miners Demo",
           "Borderlands\u00AE 4",
-          "Solasta II"
+          "Solasta II",
+          "Borderlands 4"
         ],
         "EpicGamesStore": [
           "Dead Island 2",
@@ -1406,7 +1596,9 @@
           "Warborne Above Ashes",
           "CoopRooms Demo",
           "City20 Demo",
-          "Game of Thrones Kingsroad"
+          "Game of Thrones Kingsroad",
+          "Goofy Gorillas",
+          "Assetto Corsa"
         ],
         "XboxApp": [
           "No Man\u0027s Sky",
@@ -1548,7 +1740,8 @@
           "Red Dead Redemption 2",
           "Mortal Kombat 1",
           "\u6C38\u52AB\u65E0\u95F4\u6781\u901F\u7248",
-          "Marvels.Spider.Man.2"
+          "Marvels.Spider.Man.2",
+          "juegos"
         ],
         "GOG": [
           "No Man\u0027s Sky",
@@ -1557,7 +1750,8 @@
           "Vampire: The Masquerade\u00AE - Bloodlines\u2122 2",
           "Kingdom Come: Deliverance II",
           "The Legend of Heroes: Trails through Daybreak",
-          "The Legend of Heroes: Trails through Daybreak II"
+          "The Legend of Heroes: Trails through Daybreak II",
+          "Sigilfarer: A Dice-Rolling Roguelite"
         ],
         "EpicGamesStore": [
           "Off The Grid - Early Access",
@@ -1777,7 +1971,8 @@
           "Workers \u0026 Resources: Soviet Republic",
           "Blades of Fire Demo",
           "Blades of Fire",
-          "GreedFall: The Dying World"
+          "GreedFall: The Dying World",
+          "Overwatch\u00AE"
         ],
         "UbisoftConnect": [
           "Star Wars Outlaws",
@@ -1900,7 +2095,9 @@
           "Final.Fantasy.XVI.Complete.Edition-InsaneRamZes",
           "God of War - Ragnarok",
           "liufangzhilu2",
-          "GoW.Ragnarok.Digital.Deluxe"
+          "GoW.Ragnarok.Digital.Deluxe",
+          "SteamLibrary",
+          "Grinding Gear Games"
         ],
         "EpicGamesStore": [
           "Once Human",
@@ -1992,7 +2189,8 @@
           "GOTDC",
           "Ghost of Ts-v1053.9.0623.1807",
           "The.Last.of.Us.Part.II.Remastered-InsaneRamZes",
-          "RedDeadRedemption"
+          "RedDeadRedemption",
+          "juegos"
         ],
         "Steam": [
           "No Rest for the Wicked",
@@ -2027,7 +2225,8 @@
           "Crysis 3 Remastered",
           "Microsoft Flight Simulator (2020)",
           "Starfield",
-          "Dead Island 2"
+          "Dead Island 2",
+          "Hi-Fi RUSH"
         ],
         "EpicGamesStore": [
           "Ghost of Tsushima DIRECTOR\u0027S CUT",
@@ -2195,7 +2394,8 @@
           "D.D.2",
           "Horizon Forbidden West Complete Edition-InsaneRamZes",
           "JUMP.FORCE.v3.02.Incl.ALL.DLC",
-          "FINAL.FANTASY.VII.REMAKE.INTERGRADE.v1.002"
+          "FINAL.FANTASY.VII.REMAKE.INTERGRADE.v1.002",
+          "juegos"
         ],
         "UbisoftConnect": [
           "Assassin\u0027s Creed Mirage"
@@ -2355,6 +2555,16 @@
       "sources": {
         "EpicGamesStore": [
           "NARAKA: BLADEPOINT"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS",
+      "version": "3.1.11.0",
+      "hash": "E73CD43B10F9AB462F483BA4C3B0D630",
+      "sources": {
+        "Steam": [
+          "Sand Playtest"
         ]
       }
     },
@@ -2694,7 +2904,8 @@
           "uncharted-trilogy",
           "Uncharted - The Lost Legacy",
           "Games",
-          "Uncharted Legacy of Thieves Collection-InsaneRamZes"
+          "Uncharted Legacy of Thieves Collection-InsaneRamZes",
+          "SteamLibrary"
         ],
         "GOG": [
           "UNCHARTED\u2122 Legacy of Thieves Collection",
@@ -2824,7 +3035,8 @@
           "Death Stranding",
           "DeathStrandingDC",
           "S157 v1.004",
-          "Death Stranding Directors Cut"
+          "Death Stranding Directors Cut",
+          "Games"
         ]
       }
     },
@@ -2951,7 +3163,8 @@
           "GTA San Andreas DE",
           "GTA Vice City DE",
           "GTA III DE",
-          "GTA San Andreas Definitive Edition"
+          "GTA San Andreas Definitive Edition",
+          "GTA San Andreas - The Definitive Edition"
         ],
         "EpicGamesStore": [
           "Grand Theft Auto III \u2013 The Definitive Edition",
@@ -3114,7 +3327,9 @@
           "Marvel\u0027s Guardians of the Galaxy"
         ],
         "ManuallyAdded": [
-          "Games"
+          "Games",
+          "SteamLibrary",
+          "Marvels Guardians of the Galaxy"
         ]
       }
     },
@@ -3143,7 +3358,8 @@
         ],
         "ManuallyAdded": [
           "DOOM Eternal",
-          "DOOM.Eternal.Deluxe.Edition-InsaneRamZes"
+          "DOOM.Eternal.Deluxe.Edition-InsaneRamZes",
+          "Games"
         ]
       }
     },
@@ -3346,7 +3562,8 @@
           "Alan Wake Remastered"
         ],
         "ManuallyAdded": [
-          "Alan Wake Remastered"
+          "Alan Wake Remastered",
+          "Games"
         ]
       }
     },
@@ -3363,7 +3580,8 @@
         ],
         "ManuallyAdded": [
           "The Elder Scrolls Online",
-          "Elder Scrolls Online"
+          "Elder Scrolls Online",
+          "Zenimax Online"
         ]
       }
     },
@@ -3487,7 +3705,9 @@
           "Project Sakura Demo",
           "Sanctuary: Shattered Sun Demo",
           "Island Notes",
-          "\u9547\u90AA\u2161"
+          "\u9547\u90AA\u2161",
+          "\u4E0B\u4E00\u7AD9\u6C5F\u6E56\u2161 Demo",
+          "Project Lazarus"
         ],
         "GOG": [
           "IXION",
@@ -3751,7 +3971,8 @@
         ],
         "ManuallyAdded": [
           "Call of Duty Black Ops Cold War",
-          "Call of Duty - Black Ops - Cold War"
+          "Call of Duty - Black Ops - Cold War",
+          "PC17-1"
         ],
         "BattleNet": [
           "Call of Duty: Black Ops Cold War"
@@ -3908,6 +4129,16 @@
     {
       "dll_type": "DLSS",
       "version": "2.1.39.0",
+      "hash": "7243C65DA4D177D63851E92E5EAF386E",
+      "sources": {
+        "Steam": [
+          "Mount \u0026 Blade II: Bannerlord"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS",
+      "version": "2.1.39.0",
       "hash": "6E6DA74FF85E37256BED34F64C81738A",
       "sources": {
         "Steam": [
@@ -3975,6 +4206,16 @@
       "sources": {
         "Steam": [
           "Sword and Fairy 7 Demo"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS",
+      "version": "2.1.30.0",
+      "hash": "57671973133C3539F31D5937D0E38438",
+      "sources": {
+        "Steam": [
+          "Ghostrunner Demo"
         ]
       }
     },
@@ -4131,11 +4372,85 @@
     {
       "dll_type": "DLSS_G",
       "version": "310.9.16.0",
-      "hash": "F80D3622BE5AF2DEA01EA7FC4A741520",
+      "hash": "E2EEC733A5E5BC6202402D3ACC7EC722",
       "sources": {
         "Steam": [
-          "Dragon\u0027s Dogma 2",
-          "The Witcher 3: Wild Hunt \u2014 Remastered"
+          "Portal with RTX",
+          "Half-Life 2 RTX"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS_G",
+      "version": "310.9.16.0",
+      "hash": "8BB1B236B09BA6285D92E786D63AB86E",
+      "sources": {
+        "Steam": [
+          "War Thunder"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS_G",
+      "version": "310.9.16.0",
+      "hash": "88F3EE2C44F0F8D67E0220020990CEF5",
+      "sources": {
+        "EpicGamesStore": [
+          "\u970D\u683C\u6C83\u8328\u4E4B\u9057",
+          "Hogwarts Legacy",
+          "\u0425\u043E\u0433\u0432\u0430\u0440\u0442\u0441. \u041D\u0430\u0441\u043B\u0435\u0434\u0438\u0435"
+        ],
+        "XboxApp": [
+          "Aniimo Legend",
+          "Microsoft Flight Simulator 2024"
+        ],
+        "ManuallyAdded": [
+          "juegos",
+          "HogwartsLegacy",
+          "GoW.Ragnarok.Digital.Deluxe",
+          "DRAGON BALL Sparking! ZERO",
+          "The Legend of Zelda Ocarina of Time",
+          "Sons Of The Forest",
+          "\u71D5\u4E91\u5341\u516D\u58F0 Where Winds Meet"
+        ],
+        "Steam": [
+          "Hogwarts Legacy",
+          "Portal with RTX",
+          "Half-Life 2 RTX",
+          "War Thunder",
+          "The Witcher 3: Wild Hunt \u2014 Remastered",
+          "Quarantine Zone: The Last Check",
+          "No Man\u0027s Sky",
+          "Assetto Corsa Rally",
+          "GeForce 8800 GTX - 20 Years of a Legend",
+          "Bodycam",
+          "Where Winds Meet",
+          "House Flipper Remastered Collection",
+          "Atlas Fallen",
+          "Euro Truck Simulator 2",
+          "American Truck Simulator",
+          "Active Matter",
+          "3DMark",
+          "Call of Duty\u00AE",
+          "NARAKA: BLADEPOINT",
+          "Subliminal",
+          "FIFA 22",
+          "Grand Theft Auto V Enhanced",
+          "Divinity: Original Sin Enhanced Edition",
+          "Ready or Not",
+          "Tainted Grail: The Fall of Avalon",
+          "Palworld",
+          "Grand Theft Auto III - The Definitive Edition",
+          "Grand Theft Auto: Vice City - The Definitive Edition",
+          "FATE: Reawakened",
+          "Clair Obscur: Expedition 33",
+          "Assassin\u0027s Creed Shadows",
+          "Crimson Desert Enhanced",
+          "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+          "CONTROL Resonant"
+        ],
+        "EAApp": [
+          "F1\u00AE 22"
         ]
       }
     },
@@ -4148,6 +4463,12 @@
           "CONTROL Resonant"
         ],
         "ManuallyAdded": [
+          "CONTROL Resonant"
+        ],
+        "EpicGamesStore": [
+          "CONTROL Resonant"
+        ],
+        "XboxApp": [
           "CONTROL Resonant"
         ]
       }
@@ -4258,13 +4579,28 @@
           "Gothic 1 Remake",
           "Subnautica 2",
           "Quarantine Zombies - Prologue",
-          "Far Far West"
+          "Far Far West",
+          "FragPunk",
+          "Phantom Line: Prologue",
+          "Ascent: Rivals Playtest"
         ],
         "ManuallyAdded": [
-          "Gothic 1 Remake"
+          "Gothic 1 Remake",
+          "SteamLibrary",
+          "Games"
         ],
         "GOG": [
           "Gothic 1 Remake"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS_G",
+      "version": "310.6.0.0",
+      "hash": "673A1000C3CB69C02430A17FAFD69AD6",
+      "sources": {
+        "Steam": [
+          "EMPULSE"
         ]
       }
     },
@@ -4381,7 +4717,29 @@
           "Anno 117: Pax Romana",
           "\u65E0\u51E1\u4ED9\u57DF Demo",
           "Sansar",
-          "\u002783"
+          "\u002783",
+          "Tropical Lust",
+          "Teddy\u0027s Haven",
+          "Forest Doesn\u2019t Care",
+          "ALIGNMENT Demo",
+          "FEAR OF FAITH",
+          "DIG Raiders: Anomaly Extraction",
+          "GOALS",
+          "ArcheAge Chronicles",
+          "EVERSPACE\u2122 2 - Demo",
+          "Ranger\u2019s Path: National Park Simulator",
+          "FragPunk",
+          "Phantom Line: Prologue",
+          "The Talos Principle 2",
+          "God Save Birmingham Playtest",
+          "GRAVHOUNDS",
+          "Sirens Demo",
+          "Ascent: Rivals Playtest",
+          "Wyldheart Demo",
+          "Mandate Order",
+          "\u5B97\u95E8\u8D77\u6E90",
+          "RuneScape: Dragonwilds Early Adopter Soundtrack",
+          "Deadzone Rogue 2 Demo"
         ],
         "XboxApp": [
           "Forza Horizon 6",
@@ -4397,7 +4755,8 @@
           "Beast of Reincarnation",
           "Resonance: A Plague Tale Legacy",
           "RuneScape: Dragonwilds",
-          "Mistfall Hunter"
+          "Mistfall Hunter",
+          "GRAVHOUNDS"
         ],
         "ManuallyAdded": [
           "ForzaHorizon6",
@@ -4451,7 +4810,19 @@
           "Anno 117",
           "GMZZLauncher",
           "Resonance - A Plague Tale Legacy",
-          "007.First.Light-InsaneRamZes"
+          "007.First.Light-InsaneRamZes",
+          "Where Winds Meet",
+          "STAR WARS - Galactic Racer",
+          "SteamLibrary",
+          "MSFS 2024",
+          "DS2",
+          "MSFS2024",
+          "Yimo",
+          "\u71D5\u4E91",
+          "Silver Palace",
+          "DNA Game",
+          "Assetto.Corsa.Rally",
+          "Bodycam"
         ],
         "GOG": [
           "Gothic 1 Remake",
@@ -4469,11 +4840,13 @@
         ],
         "EAApp": [
           "Battlefield\u2122 6",
-          "skate."
+          "skate.",
+          "\u300A\u6218\u5730\u98CE\u4E91\u2122 6\u300B"
         ],
         "EpicGamesStore": [
           "No More Room in Hell 2",
-          "Where Winds Meet"
+          "Where Winds Meet",
+          "Marvel Rivals"
         ]
       }
     },
@@ -4575,7 +4948,20 @@
           "RoadCraft - Public Test Server",
           "Celestial Empire",
           "Ship Graveyard Simulator 3 - Single Player Demo",
-          "Gold Mining Simulator 2 Demo"
+          "Gold Mining Simulator 2 Demo",
+          "Attack on Titan 3 / A.O.T. 3 DEMO",
+          "ATMOSFAR",
+          "Tex Murphy: Killing Moon Rising - Act 1 Playtest",
+          "Incursion Red River",
+          "Never Be Alone Demo",
+          "Seafarer: The Ship Simulator",
+          "Motocross The Game",
+          "DEAD OR ALIVE 6 Last Round",
+          "Seafarer: The Ship Sim",
+          "Kiln",
+          "Keelblade Playtest (formerly Triarchy)",
+          "Permafrost",
+          "Arknights: Endfield"
         ],
         "XboxApp": [
           "No Man\u0027s Sky",
@@ -4585,10 +4971,12 @@
           "The Outer Worlds 2",
           "Rematch",
           "Frostpunk 2: PC Edition",
-          "Corsair Cove"
+          "Corsair Cove",
+          "Onimusha: Way of the Sword"
         ],
         "BattleNet": [
-          "Diablo IV"
+          "Diablo IV",
+          "The Outer Worlds 2"
         ],
         "ManuallyAdded": [
           "Routine",
@@ -4628,7 +5016,11 @@
           "Anno 117",
           "Lego Batman",
           "\u9B54\u59733",
-          "Hypergryph Launcher"
+          "Hypergryph Launcher",
+          "Arknights Endfield bilibili",
+          "games",
+          "gamer",
+          "LEGO Batman - Legacy of the Dark Knight"
         ],
         "EAApp": [
           "Battlefield\u2122 6",
@@ -4643,7 +5035,8 @@
         ],
         "EpicGamesStore": [
           "Onimusha: Way of the Sword DEMO",
-          "GOALS"
+          "GOALS",
+          "NTE: Neverness to Everness"
         ],
         "UbisoftConnect": [
           "Anno 117 - Pax Romana"
@@ -4754,11 +5147,13 @@
         "Steam": [
           "Borderlands\u00AE 4",
           "Solasta II",
-          "Apocrypha Playtest"
+          "Apocrypha Playtest",
+          "Borderlands 4"
         ],
         "ManuallyAdded": [
           "Borderlands 4",
-          "Solasta 2"
+          "Solasta 2",
+          "SteamLibrary"
         ],
         "EAApp": [
           "Battlefield\u2122 6"
@@ -4788,7 +5183,8 @@
           "Games"
         ],
         "EAApp": [
-          "\u6781\u901F\u6ED1\u677F"
+          "\u6781\u901F\u6ED1\u677F",
+          "skate."
         ]
       }
     },
@@ -5069,7 +5465,8 @@
           "Spider-Man 2",
           "\u4E0A\u5B66\u5A01\u9F99 Demo",
           "CoopRooms Demo",
-          "City20 Demo"
+          "City20 Demo",
+          "Goofy Gorillas"
         ],
         "XboxApp": [
           "No Man\u0027s Sky",
@@ -5225,13 +5622,16 @@
           "Red Dead Redemption 2",
           "\u6C38\u52AB\u65E0\u95F4\u6781\u901F\u7248",
           "Marvels.Spider.Man.2",
-          "Neverness To Everness"
+          "Neverness To Everness",
+          "Left 4 Dead 2",
+          "Dungeons.and.Dragons.Dark.Alliance.v1.21.3891.Incl.ALL.DLC"
         ],
         "GOG": [
           "No Man\u0027s Sky",
           "Oddsparks",
           "Vampire: The Masquerade\u00AE - Bloodlines\u2122 2",
-          "EVERSPACE\u2122 2"
+          "EVERSPACE\u2122 2",
+          "Sigilfarer: A Dice-Rolling Roguelite"
         ],
         "BattleNet": [
           "Call of Duty",
@@ -5658,11 +6058,118 @@
     {
       "dll_type": "DLSS_D",
       "version": "310.9.16.0",
-      "hash": "DF0F34E37778B6A4652F6A5B5567B485",
+      "hash": "E544765751623B6D250B1E8D9C16C1C3",
       "sources": {
         "Steam": [
-          "Dragon\u0027s Dogma 2",
-          "The Witcher 3: Wild Hunt \u2014 Remastered"
+          "War Thunder",
+          "The Witcher 3: Wild Hunt \u2014 Remastered",
+          "Quarantine Zone: The Last Check",
+          "GeForce 8800 GTX - 20 Years of a Legend",
+          "Bodycam",
+          "Where Winds Meet",
+          "Active Matter",
+          "NARAKA: BLADEPOINT",
+          "Subliminal",
+          "Clair Obscur: Expedition 33",
+          "Crimson Desert Enhanced",
+          "CONTROL Resonant"
+        ],
+        "XboxApp": [
+          "Microsoft Flight Simulator 2024",
+          "FINAL FANTASY VII REBIRTH"
+        ],
+        "ManuallyAdded": [
+          "\u71D5\u4E91\u5341\u516D\u58F0 Where Winds Meet"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS_D",
+      "version": "310.9.16.0",
+      "hash": "E33AE044059535F9CB904BC31750BAF5",
+      "sources": {
+        "Steam": [
+          "War Thunder"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS_D",
+      "version": "310.9.16.0",
+      "hash": "C90BF2AC287E13A9BBEF00A4D0CF1CED",
+      "sources": {
+        "EpicGamesStore": [
+          "\u970D\u683C\u6C83\u8328\u4E4B\u9057",
+          "Hogwarts Legacy",
+          "\u0425\u043E\u0433\u0432\u0430\u0440\u0442\u0441. \u041D\u0430\u0441\u043B\u0435\u0434\u0438\u0435"
+        ],
+        "Steam": [
+          "Hogwarts Legacy",
+          "Assetto Corsa Rally"
+        ],
+        "ManuallyAdded": [
+          "HogwartsLegacy"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS_D",
+      "version": "310.9.1.0",
+      "hash": "F65FCAEE4B81BDC97A0082E4EE58F42A",
+      "sources": {
+        "Steam": [
+          "Fatekeeper",
+          "Phantom Blade Zero",
+          "GeForce 8800 GTX - 20 Years of a Legend",
+          "Dune: Awakening",
+          "Gears of War: E-Day",
+          "IfSunSets",
+          "Conan Exiles Enhanced",
+          "Fernbus Simulator",
+          "STAR WARS Zero Company\u2122",
+          "The House Always Wins",
+          "SILENT HILL: Townfall",
+          "Trench Tales",
+          "Whiskerwood",
+          "Police Chief Simulator",
+          "RUNNING TRAIN",
+          "Way of the Hunter 2"
+        ],
+        "EAApp": [
+          "STAR WARS Zero Company\u2122"
+        ],
+        "XboxApp": [
+          "Dune: Awakening",
+          "Gears of War: E-Day",
+          "Valor Mortis"
+        ],
+        "ManuallyAdded": [
+          "SteamLibrary",
+          "Gears.of.War.E-Day-InsaneRamZes",
+          "Game",
+          "Phantom Blade Zero",
+          "PBZ"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS_D",
+      "version": "310.9.1.0",
+      "hash": "A7A3E095808784FDD940CCBCDCE8D988",
+      "sources": {
+        "Steam": [
+          "GeForce 8800 GTX - 20 Years of a Legend"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS_D",
+      "version": "310.9.1.0",
+      "hash": "A42B75BACA079407059BAFE778EC1AF0",
+      "sources": {
+        "Steam": [
+          "Half-Life 2 RTX",
+          "Portal with RTX"
         ]
       }
     },
@@ -5675,6 +6182,12 @@
           "CONTROL Resonant"
         ],
         "ManuallyAdded": [
+          "CONTROL Resonant"
+        ],
+        "EpicGamesStore": [
+          "CONTROL Resonant"
+        ],
+        "XboxApp": [
           "CONTROL Resonant"
         ]
       }
@@ -5756,11 +6269,18 @@
         ],
         "Steam": [
           "007 First Light",
-          "CONTROL Resonant"
+          "CONTROL Resonant",
+          "007 First Light Free Starter Pack"
         ],
         "ManuallyAdded": [
           "CONTROL Resonant",
-          "Retail"
+          "Retail",
+          "SteamLibrary",
+          "007 First Light",
+          "gamer"
+        ],
+        "XboxApp": [
+          "007 First Light"
         ]
       }
     },
@@ -5861,11 +6381,14 @@
           "miHoYo Launcher",
           "\u7EDD\u533A\u96F6",
           "Anno 117",
-          "007.First.Light-InsaneRamZes"
+          "007.First.Light-InsaneRamZes",
+          "Where Winds Meet",
+          "\u71D5\u4E91"
         ],
         "EAApp": [
           "Battlefield\u2122 6",
-          "skate."
+          "skate.",
+          "\u300A\u6218\u5730\u98CE\u4E91\u2122 6\u300B"
         ],
         "EpicGamesStore": [
           "Where Winds Meet"
@@ -5895,13 +6418,27 @@
           "Subnautica 2",
           "Quarantine Zombies - Prologue",
           "VEIN",
-          "Far Far West"
+          "Far Far West",
+          "Phantom Line: Prologue",
+          "Ascent: Rivals Playtest"
         ],
         "ManuallyAdded": [
-          "Gothic 1 Remake"
+          "Gothic 1 Remake",
+          "SteamLibrary",
+          "Games"
         ],
         "GOG": [
           "Gothic 1 Remake"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS_D",
+      "version": "310.6.0.0",
+      "hash": "5D61784879C7D6F72B95E125DA07936A",
+      "sources": {
+        "Steam": [
+          "EMPULSE"
         ]
       }
     },
@@ -5912,6 +6449,17 @@
       "sources": {
         "Steam": [
           "Resident Evil Requiem"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS_D",
+      "version": "310.6.0.0",
+      "hash": "287DF3AB4C806D0487AF8715BBCB80D7",
+      "sources": {
+        "Steam": [
+          "RuneScape: Dragonwilds",
+          "RuneScape: Dragonwilds Early Adopter Soundtrack"
         ]
       }
     },
@@ -5980,7 +6528,30 @@
           "The House of Hikmah",
           "appid_393380",
           "\u65E0\u51E1\u4ED9\u57DF Demo",
-          "\u002783"
+          "\u002783",
+          "Tropical Lust",
+          "Teddy\u0027s Haven",
+          "Forest Doesn\u2019t Care",
+          "ALIGNMENT Demo",
+          "Endless Alice",
+          "FEAR OF FAITH",
+          "DIG Raiders: Anomaly Extraction",
+          "GOALS",
+          "ArcheAge Chronicles",
+          "EVERSPACE\u2122 2 - Demo",
+          "Ranger\u2019s Path: National Park Simulator",
+          "FragPunk",
+          "Phantom Line: Prologue",
+          "The Talos Principle 2",
+          "God Save Birmingham Playtest",
+          "GRAVHOUNDS",
+          "Sirens Demo",
+          "Ascent: Rivals Playtest",
+          "Wyldheart Demo",
+          "Mandate Order",
+          "\u5B97\u95E8\u8D77\u6E90",
+          "NO BACKUP",
+          "Deadzone Rogue 2 Demo"
         ],
         "ManuallyAdded": [
           "Gothic 1 Remake",
@@ -5991,7 +6562,13 @@
           "Mortal Shell II",
           "Mortal Shell 2",
           "Rehaunted",
-          "GMZZLauncher"
+          "GMZZLauncher",
+          "STAR WARS - Galactic Racer",
+          "SteamLibrary",
+          "Silver Palace",
+          "DNA Game",
+          "Assetto.Corsa.Rally",
+          "Bodycam"
         ],
         "GOG": [
           "Gothic 1 Remake"
@@ -6003,10 +6580,12 @@
           "THE FINALS",
           "Beast of Reincarnation",
           "RuneScape: Dragonwilds",
-          "Mistfall Hunter"
+          "Mistfall Hunter",
+          "GRAVHOUNDS"
         ],
         "EpicGamesStore": [
-          "No More Room in Hell 2"
+          "No More Room in Hell 2",
+          "Marvel Rivals"
         ]
       }
     },
@@ -6037,7 +6616,8 @@
           "Battlefield Labs",
           "Onimusha: Way of the Sword Benchmark",
           "Onimusha: Way of the Sword",
-          "Onimusha: Way of the Sword DEMO"
+          "Onimusha: Way of the Sword DEMO",
+          "Arknights: Endfield"
         ],
         "EAApp": [
           "Battlefield\u2122 6",
@@ -6055,10 +6635,13 @@
           "Arknights: Endfield",
           "Onimusha Way of the Sword",
           "Anno 117",
-          "Hypergryph Launcher"
+          "Hypergryph Launcher",
+          "Arknights Endfield bilibili",
+          "games"
         ],
         "XboxApp": [
-          "Crimson Desert"
+          "Crimson Desert",
+          "Onimusha: Way of the Sword"
         ],
         "UbisoftConnect": [
           "Anno 117 - Pax Romana"
@@ -6171,7 +6754,17 @@
           "Celestial Empire",
           "Ship Graveyard Simulator 3 - Single Player Demo",
           "Gold Mining Simulator 2 Demo",
-          "Witch It"
+          "Witch It",
+          "ATMOSFAR",
+          "Tex Murphy: Killing Moon Rising - Act 1 Playtest",
+          "Incursion Red River",
+          "Never Be Alone Demo",
+          "Seafarer: The Ship Simulator",
+          "Motocross The Game",
+          "Seafarer: The Ship Sim",
+          "Kiln",
+          "Keelblade Playtest (formerly Triarchy)",
+          "Permafrost"
         ],
         "ManuallyAdded": [
           "Routine",
@@ -6196,7 +6789,8 @@
           "The Bus",
           "Lego Batman",
           "\u9B54\u59733",
-          "Wuthering Waves\u9E23\u6F6E"
+          "Wuthering Waves\u9E23\u6F6E",
+          "LEGO Batman - Legacy of the Dark Knight"
         ],
         "XboxApp": [
           "VOID/BREAKER",
@@ -6211,10 +6805,14 @@
         ],
         "EpicGamesStore": [
           "Wuthering Waves",
-          "GOALS"
+          "GOALS",
+          "NTE: Neverness to Everness"
         ],
         "EAApp": [
           "STAR WARS Zero Company\u2122"
+        ],
+        "BattleNet": [
+          "The Outer Worlds 2"
         ]
       }
     },
@@ -6254,6 +6852,16 @@
       "sources": {
         "ManuallyAdded": [
           "REANIMAL"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS_D",
+      "version": "310.3.0.0",
+      "hash": "42A7D34E5BED9A3FE542D44F314F8A11",
+      "sources": {
+        "Steam": [
+          "Cronos: The New Dawn"
         ]
       }
     },
@@ -6353,7 +6961,8 @@
           "Games"
         ],
         "EAApp": [
-          "\u6781\u901F\u6ED1\u677F"
+          "\u6781\u901F\u6ED1\u677F",
+          "skate."
         ]
       }
     },
@@ -6361,6 +6970,17 @@
       "dll_type": "DLSS_D",
       "version": "310.2.1.0",
       "hash": "CC568DFE267DD9E716C2A0D13F06AFC5",
+      "sources": {
+        "EpicGamesStore": [
+          "Fortnite",
+          "\u300AFortnite\u300B"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS_D",
+      "version": "310.2.1.0",
+      "hash": "CA3C383556AEDE3B60FEBC84CE8E5F12",
       "sources": {
         "EpicGamesStore": [
           "Fortnite",
@@ -6417,6 +7037,16 @@
     {
       "dll_type": "DLSS_D",
       "version": "310.2.1.0",
+      "hash": "BB7B2755BA612EC90FDF3BC8013E4CF6",
+      "sources": {
+        "EpicGamesStore": [
+          "Fortnite"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS_D",
+      "version": "310.2.1.0",
       "hash": "BAD13E0ADC06F5934EE762B17CBE5BC4",
       "sources": {
         "EpicGamesStore": [
@@ -6450,6 +7080,16 @@
       "hash": "B217C706EDCD9E7A1E7D379938BDF26F",
       "sources": {
         "EpicGamesStore": [
+          "Fortnite"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS_D",
+      "version": "310.2.1.0",
+      "hash": "B211CDDA165A9B46F8EE5FEBD559D7EA",
+      "sources": {
+        "XboxApp": [
           "Fortnite"
         ]
       }
@@ -6497,10 +7137,34 @@
     {
       "dll_type": "DLSS_D",
       "version": "310.2.1.0",
-      "hash": "80D37B013A5B8836A98C8E9C80697EBA",
+      "hash": "820B82EFE66B621761BD13529E42E0F8",
       "sources": {
         "EpicGamesStore": [
           "Fortnite"
+        ],
+        "ManuallyAdded": [
+          "Fortnite"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS_D",
+      "version": "310.2.1.0",
+      "hash": "8178E9FD15204981A076A8259653EDB2",
+      "sources": {
+        "XboxApp": [
+          "Fortnite"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS_D",
+      "version": "310.2.1.0",
+      "hash": "80D37B013A5B8836A98C8E9C80697EBA",
+      "sources": {
+        "EpicGamesStore": [
+          "Fortnite",
+          "\u300AFortnite\u300B"
         ]
       }
     },
@@ -6646,6 +7310,16 @@
     {
       "dll_type": "DLSS_D",
       "version": "310.2.1.0",
+      "hash": "21109A83BCBFF76EC7FCCE21578373C5",
+      "sources": {
+        "EpicGamesStore": [
+          "Fortnite"
+        ]
+      }
+    },
+    {
+      "dll_type": "DLSS_D",
+      "version": "310.2.1.0",
       "hash": "1C8D86C971F306ED2ED911F653D0BB67",
       "sources": {
         "EpicGamesStore": [
@@ -6673,11 +7347,13 @@
         "Steam": [
           "Cosmic Miners Demo",
           "Borderlands\u00AE 4",
-          "Solasta II"
+          "Solasta II",
+          "Borderlands 4"
         ],
         "ManuallyAdded": [
           "Borderlands 4",
-          "Solasta 2"
+          "Solasta 2",
+          "SteamLibrary"
         ],
         "EpicGamesStore": [
           "Borderlands\u00AE4"
@@ -6824,7 +7500,12 @@
           "M.I.N.S.K. Playtest",
           "Tyr Playtest",
           "ACE COMBAT 8: WINGS OF THEVE",
-          "City Car Driving 2.0"
+          "City Car Driving 2.0",
+          "Tyr",
+          "Borderlands 4",
+          "Stupid Never Dies",
+          "Stupid Never Dies: First Bite Demo",
+          "Recharge"
         ],
         "ManuallyAdded": [
           "MindsEye",
@@ -6873,7 +7554,13 @@
           "Dune - Awakening",
           "Deborah\u0027s Room",
           "The.Blood.of.Dawnwalker.v1.0.5",
-          "Halo- Campaign Evolved"
+          "Halo- Campaign Evolved",
+          "Mafia - The Old Country",
+          "ACE COMBAT 8 - WINGS OF THEVE",
+          "SteamLibrary",
+          "AILA (2025)",
+          "gamer",
+          "InfinityNikkiGlobal Launcher"
         ],
         "XboxApp": [
           "Frostpunk 2: PC Edition",
@@ -6890,7 +7577,8 @@
           "Manor Lords",
           "THE FINALS",
           "Halo: Campaign Evolved",
-          "Dune: Awakening"
+          "Dune: Awakening",
+          "The Blood of Dawnwalker"
         ],
         "GOG": [
           "RoboCop: Rogue City - Unfinished Business",
@@ -7120,7 +7808,8 @@
           "\u4E0A\u5B66\u5A01\u9F99 Demo",
           "CoopRooms Demo",
           "City20 Demo",
-          "Game of Thrones Kingsroad"
+          "Game of Thrones Kingsroad",
+          "Goofy Gorillas"
         ],
         "XboxApp": [
           "Avowed",
@@ -7150,7 +7839,8 @@
         "GOG": [
           "Somber Echoes",
           "Oddsparks",
-          "Vampire: The Masquerade\u00AE - Bloodlines\u2122 2"
+          "Vampire: The Masquerade\u00AE - Bloodlines\u2122 2",
+          "Sigilfarer: A Dice-Rolling Roguelite"
         ],
         "EAApp": [
           "Battlefield Labs"
@@ -7357,6 +8047,33 @@
     },
     {
       "dll_type": "FSR_31_DX12",
+      "version": "2.3.0.4555",
+      "hash": "08561837C75E2F9374E48B2320F473B2",
+      "sources": {
+        "EpicGamesStore": [
+          "Dakar Desert Rally"
+        ],
+        "ManuallyAdded": [
+          "Red Dead Redemption"
+        ],
+        "Steam": [
+          "A Plague Tale: Requiem",
+          "SCARLET NEXUS",
+          "Dragon Age\u2122: The Veilguard",
+          "Dragon\u0027s Dogma 2",
+          "Clair Obscur: Expedition 33",
+          "FINAL FANTASY XVI",
+          "Avatar: Frontiers of Pandora",
+          "Monster Hunter Wilds",
+          "Cyberpunk 2077"
+        ],
+        "UbisoftConnect": [
+          "Far Cry 6"
+        ]
+      }
+    },
+    {
+      "dll_type": "FSR_31_DX12",
       "version": "2.3.0.2740",
       "hash": "DE911B016F4849D4DC7A358058C9E3CB",
       "sources": {
@@ -7390,7 +8107,17 @@
           "Ready or Not",
           "Gothic 1 Remake",
           "ARC Raiders",
-          "Halo: The Master Chief Collection"
+          "Halo: The Master Chief Collection",
+          "The Witcher 3: Wild Hunt \u2014 Remastered",
+          "VR HOT",
+          "Black Myth: Wukong",
+          "Crimson Desert Enhanced",
+          "How to Fish",
+          "Risk of Rain 2",
+          "Resident Evil 6",
+          "REANIMAL",
+          "God of War",
+          "Subnautica 2"
         ],
         "ManuallyAdded": [
           "LEGO Horizon Adventures_b17118306_ElEnemigos",
@@ -7403,7 +8130,10 @@
           "cyberpunk",
           "Rune Factory Guardians of Azuma",
           "Neverness To Everness",
-          "Mafia The Old Country"
+          "Mafia The Old Country",
+          "Resident Evil 2 Remake",
+          "Hypergryph Launcher",
+          "InfinityNikkiGlobal"
         ],
         "UbisoftConnect": [
           "Tom Clancy\u0027s Ghost Recon Wildlands",
@@ -7411,16 +8141,24 @@
         ],
         "EpicGamesStore": [
           "A Plague Tale: Innocence",
-          "Control"
+          "Control",
+          "TerraScape",
+          "Alan Wake 2"
         ],
         "GOG": [
           "World in Conflict: Complete Edition",
-          "The Elder Scrolls V: Skyrim Special Edition"
+          "The Elder Scrolls V: Skyrim Special Edition",
+          "Cyberpunk 2077",
+          "Cronos: The New Dawn"
         ],
         "XboxApp": [
           "ARK: Survival Ascended",
           "Palworld",
-          "Halo: Campaign Evolved"
+          "Halo: Campaign Evolved",
+          "Microsoft Flight Simulator 2024"
+        ],
+        "EAApp": [
+          "Battlefield\u2122 V"
         ]
       }
     },
@@ -7479,7 +8217,9 @@
           "Crimson Desert Enhanced",
           "Assetto Corsa",
           "DEATH STRANDING 2: ON THE BEACH",
-          "Path of Exile 2"
+          "Path of Exile 2",
+          "Kingdom Come: Deliverance II",
+          "Fatekeeper"
         ],
         "ManuallyAdded": [
           "Bin",
@@ -7572,7 +8312,8 @@
           "Black Myth: Wukong",
           "Tainted Grail: The Fall of Avalon",
           "Crimson Desert",
-          "Microsoft Flight Simulator 2024"
+          "Microsoft Flight Simulator 2024",
+          "The Forever Winter"
         ],
         "EpicGamesStore": [
           "Dead Island 2",
@@ -7731,7 +8472,8 @@
           "The Thaumaturge",
           "Mirror\u0027s Edge\u2122 Catalyst",
           "The First Berserker: Khazan",
-          "No Rest for the Wicked"
+          "No Rest for the Wicked",
+          "The Lord of the Rings: Gollum\u2122"
         ],
         "EpicGamesStore": [
           "F1\u00AE Manager\u00A02024",
@@ -7839,7 +8581,8 @@
           "Starfield",
           "\u30D7\u30ED\u91CE\u7403\u30B9\u30D4\u30EA\u30C3\u30C42024-2025",
           "eBaseball\u2122: PRO SPIRIT",
-          "Korea. IL-2 Series"
+          "Korea. IL-2 Series",
+          "Half-Life: Alyx"
         ],
         "ManuallyAdded": [
           "The Last of Us Part II Remastered",
@@ -8044,6 +8787,19 @@
     {
       "dll_type": "FSR_31_DX12",
       "version": "1.0.1.0",
+      "hash": "EBDB2E637C8C0E9F03D72F03538B7ABB",
+      "sources": {
+        "ManuallyAdded": [
+          "Delta Force"
+        ],
+        "Steam": [
+          "Delta Force"
+        ]
+      }
+    },
+    {
+      "dll_type": "FSR_31_DX12",
+      "version": "1.0.1.0",
       "hash": "EB5223BA00E1840A09CAD9CD307A5083",
       "sources": {
         "Steam": [
@@ -8128,6 +8884,16 @@
     {
       "dll_type": "FSR_31_DX12",
       "version": "1.0.1.0",
+      "hash": "D552DC4713608F43880DE00E9FF7CBFA",
+      "sources": {
+        "Steam": [
+          "Rideshare \\"
+        ]
+      }
+    },
+    {
+      "dll_type": "FSR_31_DX12",
+      "version": "1.0.1.0",
       "hash": "D4D4F62D5E79B1D555DA743850C43DE5",
       "sources": {
         "Steam": [
@@ -8162,6 +8928,16 @@
       "sources": {
         "Steam": [
           "SPLITGATE: Arena Reloaded"
+        ]
+      }
+    },
+    {
+      "dll_type": "FSR_31_DX12",
+      "version": "1.0.1.0",
+      "hash": "C5CD663DB5C9D9B5588378684E3CE4C3",
+      "sources": {
+        "ManuallyAdded": [
+          "Delta Force"
         ]
       }
     },
@@ -8419,6 +9195,16 @@
     {
       "dll_type": "FSR_31_DX12",
       "version": "1.0.1.0",
+      "hash": "9D164AD802301FF70140C4B9C2D6949C",
+      "sources": {
+        "ManuallyAdded": [
+          "Dante\u0027s Inferno"
+        ]
+      }
+    },
+    {
+      "dll_type": "FSR_31_DX12",
+      "version": "1.0.1.0",
       "hash": "9BCF0A6AB8BAE1985AEFD9BF50CB83D1",
       "sources": {
         "ManuallyAdded": [
@@ -8606,6 +9392,9 @@
       "sources": {
         "Steam": [
           "AILA"
+        ],
+        "ManuallyAdded": [
+          "AILA (2025)"
         ]
       }
     },
@@ -8655,7 +9444,8 @@
           "EVE Online",
           "Revenge of the Savage Planet Demo",
           "Beast of Reincarnation",
-          "City20 Demo"
+          "City20 Demo",
+          "Recharge"
         ],
         "GOG": [
           "KARMA: The Dark World",
@@ -8677,7 +9467,8 @@
           "MotoGP 25",
           "BeastOfReincarnation",
           "Beast.of.Reincarnation",
-          "Beast of Reincarnation"
+          "Beast of Reincarnation",
+          "gamer"
         ],
         "XboxApp": [
           "Revenge of the Savage Planet PC"
@@ -9221,7 +10012,8 @@
           "Marvel\u2019s Spider-Man - Miles Morales",
           "GOTDC",
           "Marvel\u0027s Spider-Man Miles Morales",
-          "MSMR"
+          "MSMR",
+          "juegos"
         ],
         "EpicGamesStore": [
           "Marvel\u2019s Spider-Man: Miles Morales",
@@ -9418,6 +10210,43 @@
   "FSR_31_VK": [
     {
       "dll_type": "FSR_31_VK",
+      "version": "1.0.2.4555",
+      "hash": "42D85791C9DBBF49A0DE18B01A67CD40",
+      "sources": {
+        "EpicGamesStore": [
+          "Dakar Desert Rally"
+        ],
+        "ManuallyAdded": [
+          "Red Dead Redemption"
+        ],
+        "Steam": [
+          "A Plague Tale: Requiem",
+          "SCARLET NEXUS",
+          "Dragon Age\u2122: The Veilguard",
+          "Dragon\u0027s Dogma 2",
+          "Clair Obscur: Expedition 33",
+          "FINAL FANTASY XVI",
+          "Avatar: Frontiers of Pandora",
+          "Monster Hunter Wilds",
+          "Cyberpunk 2077"
+        ],
+        "UbisoftConnect": [
+          "Far Cry 6"
+        ]
+      }
+    },
+    {
+      "dll_type": "FSR_31_VK",
+      "version": "1.0.1.42386",
+      "hash": "FD1E824E5EE00B144A4838125F08B25B",
+      "sources": {
+        "XboxApp": [
+          "DOOM: The Dark Ages"
+        ]
+      }
+    },
+    {
+      "dll_type": "FSR_31_VK",
       "version": "1.0.1.42386",
       "hash": "FA506E7F516029ECE509181CF72094A5",
       "sources": {
@@ -9525,6 +10354,16 @@
       "hash": "ADDB702C62088D5D4D9D82152A8FD932",
       "sources": {
         "XboxApp": [
+          "DOOM: The Dark Ages"
+        ]
+      }
+    },
+    {
+      "dll_type": "FSR_31_VK",
+      "version": "1.0.1.42386",
+      "hash": "7D3EEB37DAF79B75479C90BA832D8403",
+      "sources": {
+        "Steam": [
           "DOOM: The Dark Ages"
         ]
       }
@@ -10341,6 +11180,16 @@
     {
       "dll_type": "XeSS",
       "version": "2.0.2.68",
+      "hash": "CA9B092677367BB6FAA97134CECBFFE8",
+      "sources": {
+        "EAApp": [
+          "skate."
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS",
+      "version": "2.0.2.68",
       "hash": "A2DA7EE1D309EA0DE5798C690DD4BE63",
       "sources": {
         "Steam": [
@@ -10412,6 +11261,38 @@
       "dll_type": "XeSS",
       "version": "2.0.2.68",
       "hash": "3E04F9DDA856C08D99DB9365ACB1268A",
+      "sources": {
+        "Steam": [
+          "skate."
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS",
+      "version": "2.0.2.68",
+      "hash": "32F8C94286421E79D4230795EDE7E86F",
+      "sources": {
+        "Steam": [
+          "Zenless Zone Zero"
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS",
+      "version": "2.0.2.68",
+      "hash": "0F8F46B6411B032FE57EC4C07B2E4F21",
+      "sources": {
+        "ManuallyAdded": [
+          "ZenlessZoneZero Game",
+          "Zenless Zone Zero",
+          "\u7EDD\u533A\u96F6"
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS",
+      "version": "2.0.2.68",
+      "hash": "065B94667D7A2F50E1CBE442E5BD9F0F",
       "sources": {
         "Steam": [
           "skate."
@@ -10559,7 +11440,8 @@
           "Games"
         ],
         "EAApp": [
-          "\u6781\u901F\u6ED1\u677F"
+          "\u6781\u901F\u6ED1\u677F",
+          "skate."
         ]
       }
     },
@@ -10630,6 +11512,16 @@
     {
       "dll_type": "XeSS",
       "version": "2.0.1.41",
+      "hash": "43D2E0F24B6FA46FDAD6F985BFB2AC39",
+      "sources": {
+        "EAApp": [
+          "EA SPORTS College Football 27"
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS",
+      "version": "2.0.1.41",
       "hash": "361E4F7C23D958A11BC3910A8E2154AC",
       "sources": {
         "EAApp": [
@@ -10684,6 +11576,16 @@
       "sources": {
         "Steam": [
           "skate."
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS",
+      "version": "2.0.1.32",
+      "hash": "E024F2E03034E9453D3A1CC0749829BB",
+      "sources": {
+        "Steam": [
+          "DOOM: The Dark Ages"
         ]
       }
     },
@@ -10795,6 +11697,16 @@
     {
       "dll_type": "XeSS",
       "version": "2.0.1.32",
+      "hash": "9703542C07CBE1836720AE15D1D8FB0D",
+      "sources": {
+        "Steam": [
+          "DOOM: The Dark Ages"
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS",
+      "version": "2.0.1.32",
       "hash": "94E4D8BFB8934990FF4E59B156FB2473",
       "sources": {
         "XboxApp": [
@@ -10868,6 +11780,26 @@
       "hash": "59559BDEBCB741148B3409CCAA6E607F",
       "sources": {
         "Steam": [
+          "DOOM: The Dark Ages"
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS",
+      "version": "2.0.1.32",
+      "hash": "557DD21EB8054A9FE61C0C9AFEA5655D",
+      "sources": {
+        "Steam": [
+          "DOOM: The Dark Ages"
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS",
+      "version": "2.0.1.32",
+      "hash": "52BDAD367A0745E228D58B5A3C77F860",
+      "sources": {
+        "XboxApp": [
           "DOOM: The Dark Ages"
         ]
       }
@@ -11459,6 +12391,16 @@
     {
       "dll_type": "XeSS",
       "version": "1.3.0.28",
+      "hash": "E928411A97F5B7E8990B7A99B9B784BC",
+      "sources": {
+        "EpicGamesStore": [
+          "Fortnite"
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS",
+      "version": "1.3.0.28",
       "hash": "E6D94816C5DC3E62194D1BB8A20A12BC",
       "sources": {
         "ManuallyAdded": [
@@ -11508,6 +12450,16 @@
         "Steam": [
           "Senua\u2019s Saga: Hellblade II",
           "Hellblade II: Senua\u2019s Saga"
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS",
+      "version": "1.3.0.28",
+      "hash": "D4FDC155F4901021DFA33B189AD5E4CF",
+      "sources": {
+        "XboxApp": [
+          "Fortnite"
         ]
       }
     },
@@ -11917,6 +12869,19 @@
     {
       "dll_type": "XeSS",
       "version": "1.3.0.28",
+      "hash": "6BCC1A545BE3F05B98704B6700BC2940",
+      "sources": {
+        "EpicGamesStore": [
+          "Fortnite"
+        ],
+        "ManuallyAdded": [
+          "Fortnite"
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS",
+      "version": "1.3.0.28",
       "hash": "6709513160CFCE8AD5F5DD01AD4E60B5",
       "sources": {
         "EpicGamesStore": [
@@ -11981,6 +12946,16 @@
       "dll_type": "XeSS",
       "version": "1.3.0.28",
       "hash": "58B9DFB2376E2B5D28C88AA7FFBD53F4",
+      "sources": {
+        "XboxApp": [
+          "Fortnite"
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS",
+      "version": "1.3.0.28",
+      "hash": "58804541D5CF56BD20C36B251DAFF190",
       "sources": {
         "XboxApp": [
           "Fortnite"
@@ -12106,6 +13081,16 @@
     {
       "dll_type": "XeSS",
       "version": "1.3.0.28",
+      "hash": "3BD287E40716C96260D3D5E9CC93812D",
+      "sources": {
+        "EpicGamesStore": [
+          "Fortnite"
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS",
+      "version": "1.3.0.28",
       "hash": "3B8D2F60062A72A4C5ED5E8D75A5B691",
       "sources": {
         "EpicGamesStore": [
@@ -12219,7 +13204,8 @@
       "hash": "222A9EB9F5FDFEA0F7B92E6D19970813",
       "sources": {
         "EpicGamesStore": [
-          "Fortnite"
+          "Fortnite",
+          "\u300AFortnite\u300B"
         ]
       }
     },
@@ -12260,6 +13246,17 @@
       "sources": {
         "EpicGamesStore": [
           "Fortnite"
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS",
+      "version": "1.3.0.28",
+      "hash": "0FA65A7E67EABBD00930D9E13AF4D2BA",
+      "sources": {
+        "EpicGamesStore": [
+          "Fortnite",
+          "\u300AFortnite\u300B"
         ]
       }
     },
@@ -12827,6 +13824,16 @@
     {
       "dll_type": "XeLL",
       "version": "1.3.0.5",
+      "hash": "F53CD62082255608BCB5555830E7D490",
+      "sources": {
+        "EAApp": [
+          "skate."
+        ]
+      }
+    },
+    {
+      "dll_type": "XeLL",
+      "version": "1.3.0.5",
       "hash": "D95CBE6B97040841FEBBAB95BF1BE47A",
       "sources": {
         "Steam": [
@@ -12867,6 +13874,26 @@
     {
       "dll_type": "XeLL",
       "version": "1.3.0.5",
+      "hash": "8A294F04026E2A86A255546C493D5545",
+      "sources": {
+        "Steam": [
+          "skate."
+        ]
+      }
+    },
+    {
+      "dll_type": "XeLL",
+      "version": "1.3.0.5",
+      "hash": "7EE650DBBE9FDE8C85B6B493A86596F2",
+      "sources": {
+        "Steam": [
+          "Zenless Zone Zero"
+        ]
+      }
+    },
+    {
+      "dll_type": "XeLL",
+      "version": "1.3.0.5",
       "hash": "3D0725AAF1F8CB46B3E1AC3BDD44A301",
       "sources": {
         "Steam": [
@@ -12881,6 +13908,18 @@
       "sources": {
         "EAApp": [
           "skate."
+        ]
+      }
+    },
+    {
+      "dll_type": "XeLL",
+      "version": "1.3.0.5",
+      "hash": "0A697F6E33EEA7EE6BE6216EE4595CAD",
+      "sources": {
+        "ManuallyAdded": [
+          "ZenlessZoneZero Game",
+          "Zenless Zone Zero",
+          "\u7EDD\u533A\u96F6"
         ]
       }
     },
@@ -13059,7 +14098,8 @@
           "Games"
         ],
         "EAApp": [
-          "\u6781\u901F\u6ED1\u677F"
+          "\u6781\u901F\u6ED1\u677F",
+          "skate."
         ]
       }
     },
@@ -13100,6 +14140,16 @@
       "sources": {
         "Steam": [
           "EA SPORTS\u2122 College Football 27"
+        ]
+      }
+    },
+    {
+      "dll_type": "XeLL",
+      "version": "1.1.0.6",
+      "hash": "CFD6E2594226924CEAD334A79FD8951A",
+      "sources": {
+        "EAApp": [
+          "EA SPORTS College Football 27"
         ]
       }
     },
@@ -13219,6 +14269,55 @@
   "XeSS_FG": [
     {
       "dll_type": "XeSS_FG",
+      "version": "1.3.4.95",
+      "hash": "C4500E1A97E4AD7174ADFDD3AC063F35",
+      "sources": {
+        "Steam": [
+          "Call of Duty\u00AE",
+          "The Elder Scrolls V: Skyrim Special Edition"
+        ],
+        "ManuallyAdded": [
+          "SteamLibrary",
+          "Call of Duty",
+          "Call of Duty Modern Warfare 4",
+          "Call of Duty - Modern Warfare 4",
+          "Modern Warfare 4",
+          "Build.25909941.V2",
+          "Call of Duty Modern Warfare 4 2026",
+          "Call of Duty Modern Warfare 4 Campaign"
+        ],
+        "BattleNet": [
+          "Call of Duty"
+        ],
+        "XboxApp": [
+          "Call of Duty\u00AE"
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS_FG",
+      "version": "1.3.1.78",
+      "hash": "77B33547BD5193CEC3E3B8958CAF697F",
+      "sources": {
+        "ManuallyAdded": [
+          "ZenlessZoneZero Game",
+          "Zenless Zone Zero",
+          "\u7EDD\u533A\u96F6"
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS_FG",
+      "version": "1.3.1.78",
+      "hash": "45BA2E586C96736B2B8B753719504685",
+      "sources": {
+        "Steam": [
+          "Zenless Zone Zero"
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS_FG",
       "version": "1.3.1.68",
       "hash": "C111AE8534B8FA44BDDC4E1E1E5EABAF",
       "sources": {
@@ -13263,6 +14362,26 @@
       "hash": "2D44ED6210DD0F9114E79BF3D13BA328",
       "sources": {
         "Steam": [
+          "skate."
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS_FG",
+      "version": "1.3.1.68",
+      "hash": "2A527EF43E6137AD546578CB3B9CAE78",
+      "sources": {
+        "Steam": [
+          "skate."
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS_FG",
+      "version": "1.3.1.68",
+      "hash": "271A85B12561B8ECD88879F6BBCCBDAF",
+      "sources": {
+        "EAApp": [
           "skate."
         ]
       }
@@ -13484,6 +14603,16 @@
     {
       "dll_type": "XeSS_FG",
       "version": "1.1.0.19",
+      "hash": "B04B3A353A32D99C0680E14E5C94D124",
+      "sources": {
+        "EAApp": [
+          "EA SPORTS College Football 27"
+        ]
+      }
+    },
+    {
+      "dll_type": "XeSS_FG",
+      "version": "1.1.0.19",
       "hash": "AA83A289EFC680762E62836B1940A04C",
       "sources": {
         "Steam": [
@@ -13533,7 +14662,8 @@
           "Games"
         ],
         "EAApp": [
-          "\u6781\u901F\u6ED1\u677F"
+          "\u6781\u901F\u6ED1\u677F",
+          "skate."
         ]
       }
     },
