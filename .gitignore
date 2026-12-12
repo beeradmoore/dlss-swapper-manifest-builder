@@ -10,3 +10,4 @@ generated_files/
 .DS_Store
 *.user
 src/NewDLLHandler/token.txt
+manifest_private.pem
