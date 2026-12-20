@@ -1,6 +1,7 @@
-﻿using Serilog;
+using Serilog;
 using System;
 using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
 using System.Diagnostics;
 using System.Security.Cryptography;
 using System.Text;
@@ -81,6 +82,15 @@ internal class ManifestSigner
                     }
 
                     memoryStream.Position = 0;
+
+                    // Output json as a test
+                    /*
+                    using (var streamReader = new StreamReader(memoryStream, leaveOpen: true))
+                    {
+                        var manifestStringTest = await streamReader.ReadToEndAsync();
+                    }
+                    memoryStream.Position = 0;
+                    */
 
                     // Verify the signature
                     using (var ecdsa = ECDsa.Create(ECCurve.NamedCurves.nistP384))

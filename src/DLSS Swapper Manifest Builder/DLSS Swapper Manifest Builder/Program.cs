@@ -1,4 +1,4 @@
-﻿using System.Diagnostics;
+using System.Diagnostics;
 using System.Text.Json;
 using DLSS_Swapper_Manifest_Builder;
 using DLSS_Swapper_Manifest_Builder.Processors;
@@ -144,7 +144,7 @@ using (var stream = File.OpenRead(knownDLLSourcesMissingPath))
 	}
 
 	if (knownDLLSourcesMissing.TryGetValue("DLSS_G", out var DLSS_G))
-	{	
+	{
 		manifest.KnownDLLs.DLSS_G = DLSS_G.Select(x => x.ToHashedKnownDLL()).ToList();
 	}
 
@@ -194,7 +194,7 @@ using (var memoryStream = new MemoryStream())
     manifest.ManifestSignatureDate = DateTime.UtcNow;
 
     // Create json with empty signature first
-    JsonSerializer.Serialize(memoryStream, manifest, new JsonSerializerOptions() { WriteIndented = true });
+    JsonSerializer.Serialize(memoryStream, manifest, new JsonSerializerOptions() { WriteIndented = true, NewLine = "\n" });
 
 	// Generate signature
 	memoryStream.Position = 0;
@@ -204,7 +204,7 @@ using (var memoryStream = new MemoryStream())
     // Create the json again, this time with the signature
     memoryStream.Position = 0;
     memoryStream.SetLength(0);
-    JsonSerializer.Serialize(memoryStream, manifest, new JsonSerializerOptions() { WriteIndented = true });
+    JsonSerializer.Serialize(memoryStream, manifest, new JsonSerializerOptions() { WriteIndented = true, NewLine = "\n" });
 
     var valid = await manifestSigner.ValidateManifestSignatureAsync(memoryStream);
 	if (valid == false)
@@ -224,7 +224,14 @@ using (var memoryStream = new MemoryStream())
 
 // Copy to root of the repo
 var repoRootManifestPath = Path.Combine("..", "..", "..", "..", "..", "..", "manifest.json");
-File.Copy(DLLProcessor.OutputManifestPath, repoRootManifestPath, true);
+if (File.Exists(repoRootManifestPath))
+{
+    File.Copy(DLLProcessor.OutputManifestPath, repoRootManifestPath, true);
+}
+else
+{
+    Log.Warning("Not copying to the root of this repository.");
+}
 
 //Copy to DLSS Swapper docs if the folder is in a relative location.
 var dlssSwapperRepoManifestPath = Path.Combine("..", "..", "..", "..", "..", "..", "..", "dlss-swapper", "docs", "manifest.json");
@@ -232,12 +239,20 @@ if (File.Exists(dlssSwapperRepoManifestPath))
 {
 	File.Copy(DLLProcessor.OutputManifestPath, dlssSwapperRepoManifestPath, true);
 }
+else
+{
+    Log.Warning("Not copying to the docs folder of DLSS Swapper as it is not pulled down.");
+}
 
 // COpy to DLSS Swapper static_assets file
 var dlssSwapperStaticManifestPath = Path.Combine("..", "..", "..", "..", "..", "..", "..", "dlss-swapper", "src", "Assets", "static_manifest.json");
 if (File.Exists(dlssSwapperStaticManifestPath))
 {
     File.Copy(DLLProcessor.OutputManifestPath, dlssSwapperStaticManifestPath, true);
+}
+else
+{
+    Log.Warning("Not copying to the Assets folder of DLSS Swapper as it is not pulled down.");
 }
 
 

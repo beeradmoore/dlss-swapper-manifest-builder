@@ -43,7 +43,7 @@ if (File.Exists(knownDLLHashesFile))
     }
 }
 
-// Need to handle this manually as users like to create a new issue and close it themselves for no reason 
+// Need to handle this manually as users like to create a new issue and close it themselves for no reason
 if (File.Exists(handledIssuesFile))
 {
     using (var stream = File.OpenRead(handledIssuesFile))
@@ -70,15 +70,15 @@ if (File.Exists(handledIssuesFile))
 var manuallyHandledIssues = new int[]
 {
     5182, 5145, 5144, 5143, 5122, 5095, 5074, 5033, 5032, 5021,
-    5004, 4991, 4974, 4915, 4907, 4896, 4892, 4889, 
+    5004, 4991, 4974, 4915, 4907, 4896, 4892, 4889,
 
-    4839, 4834, 4812, 4760, 4718, 4710, 
+    4839, 4834, 4812, 4760, 4718, 4710,
 
 
-    4640, 4635, 4595, 4586, 4580, 4519, 4509, 
+    4640, 4635, 4595, 4586, 4580, 4519, 4509,
 
     4492, 4484, 4478, 4474, 4466, 4464, 4460, 4427, 4412, 4406,
-    4344, 4321, 4274, 
+    4344, 4321, 4274,
 
     4215, 4156, 4132,
 
@@ -86,33 +86,33 @@ var manuallyHandledIssues = new int[]
     3875, 3874,
 
     3835, 3792, 3779, 3773, 3772, 3758, 3757, 3751, 3746, 3745,
-	3619, 3531, 3522, 3517, 3507, 3506, 3500, 3493, 
+	3619, 3531, 3522, 3517, 3507, 3506, 3500, 3493,
 
 	3420, 3416, 3411, 3393, 3376, 3336,
 
 	3320, 3306, 3290,
 
-	3226, 3164, 3160, 3146, 3141, 3139, 3138, 
-	3061, 
+	3226, 3164, 3160, 3146, 3141, 3139, 3138,
+	3061,
 
 	3016, 3015, 3007, 2919, 2915, 2907, 2883, 2877, 2858, 2853,
 	2810, 2767, 2754, 2739, 2722, 2703, 2687, 2686, 2669, 2656,
-    2643, 2638, 2635, 2634, 2615, 2609, 2597, 2591, 2550, 2544, 
-    2542, 2541, 2535, 2533, 2532, 2531, 2530, 2529, 2522, 2512, 
-    2500, 2495, 2492, 2485, 2453, 2411, 2383, 2371, 2368, 2339, 
-    2311, 2287, 2266, 2263, 2262, 2254, 2237, 
+    2643, 2638, 2635, 2634, 2615, 2609, 2597, 2591, 2550, 2544,
+    2542, 2541, 2535, 2533, 2532, 2531, 2530, 2529, 2522, 2512,
+    2500, 2495, 2492, 2485, 2453, 2411, 2383, 2371, 2368, 2339,
+    2311, 2287, 2266, 2263, 2262, 2254, 2237,
 
 	2207, 2202, 2200, 2175, 2170,
 
     2142, 2108, 2079,
 
     2032, 2023, 2017, 1989, 1935, 1922, 1907, 1841,
-    1829, 1828, 1825, 1800, 1799, 
+    1829, 1828, 1825, 1800, 1799,
 
-    1798, 1778, 1747, 1732, 1720, 1686, 
+    1798, 1778, 1747, 1732, 1720, 1686,
 
     1639, 1627, 1607, 1597, 1594, 1588, 1571, 1569,
-    1561, 1544, 1513, 
+    1561, 1544, 1513,
 
     1479, 1467, 1424, 1402, 1353, 1332, 1327, 1325,
     1291, 1289, 1288, 1287, 1279, 1277, 1266, 1256,
@@ -245,8 +245,8 @@ try
 			newIssues.Remove(pullRequest);
 		}
 
-        File.WriteAllText(githubIssuesFile, JsonSerializer.Serialize(newIssues, new JsonSerializerOptions() { WriteIndented = true } ));
-        
+        File.WriteAllText(githubIssuesFile, JsonSerializer.Serialize(newIssues, new JsonSerializerOptions() { WriteIndented = true, NewLine = "\n" } ));
+
         foreach (var issue in newIssues)
         {
             issues.Add(LocalIssue.FromIssue(issue));
@@ -496,7 +496,7 @@ try
     {
         if (a.Version == b.Version)
         {
-            // If version matches sort on hash. This has no real meaning but it makes it 
+            // If version matches sort on hash. This has no real meaning but it makes it
             // consitant between runs and updates.
             return b.Hash.CompareTo(a.Hash);
         }
@@ -510,10 +510,10 @@ try
     }
 
 	// Write out the DLL source file list
-	File.WriteAllText(knownDLLSourcesFile, JsonSerializer.Serialize(knownDLLs, new JsonSerializerOptions() { WriteIndented = true }));
+	File.WriteAllText(knownDLLSourcesFile, JsonSerializer.Serialize(knownDLLs, new JsonSerializerOptions() { WriteIndented = true, NewLine = "\n" }));
 
     // Write handled issues to file
-    File.WriteAllText(handledIssuesFile, JsonSerializer.Serialize(handledIssues, new JsonSerializerOptions() { WriteIndented = true }));
+    File.WriteAllText(handledIssuesFile, JsonSerializer.Serialize(handledIssues, new JsonSerializerOptions() { WriteIndented = true, NewLine = "\n" }));
 
 
     // Build a known DLL hash list file
@@ -615,7 +615,7 @@ try
     }
 
     // Write it out.
-    File.WriteAllText(knownDLLSourcesMissingFile, JsonSerializer.Serialize(knownDLLs, new JsonSerializerOptions() { WriteIndented = true }));
+    File.WriteAllText(knownDLLSourcesMissingFile, JsonSerializer.Serialize(knownDLLs, new JsonSerializerOptions() { WriteIndented = true, NewLine = "\n" }));
 
 }
 catch (Exception ex)
